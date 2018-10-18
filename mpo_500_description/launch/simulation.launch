@@ -54,7 +54,7 @@
 <!---=================================================================================================================================================================-->
 
   <!--Robot description to param server-->
-  <param name="robot_description" command="$(find xacro)/xacro.py '$(find mpo_500_description)/$(arg robotname).urdf.xacro'"/>
+  <param name="robot_description" command="$(find xacro)/xacro.py '$(find mpo_500_description)/urdf/$(arg robotname).urdf.xacro'"/>
 
   <node name="$(arg robotname)_spawn" pkg="gazebo_ros" type="spawn_model" output="screen"
   args="-urdf -param robot_description -model $(arg robotname) " />
@@ -79,8 +79,8 @@
  <!--if arg rviz is set to true-->
 
  <group if="$(arg rviz)">
- <param name="robot_description" command="$(find xacro)/xacro.py '$(find mpo_500_description)/$(arg robotname).urdf.xacro' name:=$(arg robotname)"/> 
- <arg name="rvizconfig" default="$(find mpo_500_description)/$(arg robotname)_config.rviz" />
+ <param name="robot_description" command="$(find xacro)/xacro.py '$(find mpo_500_description)/urdf/$(arg robotname).urdf.xacro' name:=$(arg robotname)"/> 
+ <arg name="rvizconfig" default="$(find mpo_500_description)/urdf/$(arg robotname)_config.rviz" />
  <node name="rviz" pkg="rviz" type="rviz" args="-d $(arg rvizconfig)" required="true"/>
  </group>
  
