@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+
+  <!--set to the required robot and world-->
+  <arg name="robotname" value="mpo_700"/>
+  <arg name="robotworld" value="neobotix_env2.world"/>
+  
+  <!-- include simulation -->
+  <include file="$(find neo_simulation)/launch/simulation.launch">
+   <arg name="robotname" value="$(arg robotname)" />
+   <arg name="robotworld" value="$(arg robotworld)" />
+  </include>
+
+</launch>
