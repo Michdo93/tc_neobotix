@@ -198,7 +198,7 @@
     <visual>
       <origin rpy="0 0 1.571" xyz="0. 0. 0.215"/>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/mpo_500/MPO-500-BODY.STL"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/mpo_500/MPO-500-BODY.STL"/>
       </geometry>
       <material name="Neobotix/Grey"/>
     </visual>
@@ -227,7 +227,7 @@
     <visual>
       <origin rpy="0 0 1.571" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/mpo_500/Mecanum-Rad links.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/mpo_500/Mecanum-Rad links.stl" scale="0.001 0.001 0.001"/>
       </geometry>
       <material name="Neobotix/Black"/>
     </visual>
@@ -254,7 +254,7 @@
     <visual>
       <origin rpy="0 0 1.571" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/mpo_500/Mecanum-Rad rechts.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/mpo_500/Mecanum-Rad rechts.stl" scale="0.001 0.001 0.001"/>
       </geometry>
       <material name="Neobotix/Black"/>
     </visual>
@@ -281,7 +281,7 @@
     <visual>
       <origin rpy="0 0 1.571" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/mpo_500/Mecanum-Rad links.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/mpo_500/Mecanum-Rad links.stl" scale="0.001 0.001 0.001"/>
       </geometry>
       <material name="Neobotix/Black"/>
     </visual>
@@ -308,7 +308,7 @@
     <visual>
       <origin rpy="0 0 1.571" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/mpo_500/Mecanum-Rad rechts.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/mpo_500/Mecanum-Rad rechts.stl" scale="0.001 0.001 0.001"/>
       </geometry>
       <material name="Neobotix/Black"/>
     </visual>
@@ -335,7 +335,7 @@
     <visual>
       <origin rpy="0 0 -1.57" xyz="0 0 -0.04"/>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/mpo_500/MPO-500-SICK.STL"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/mpo_500/MPO-500-SICK.STL"/>
       </geometry>
       <material name="Neobotix/Yellow"/>
     </visual>
@@ -361,7 +361,7 @@
     <visual>
       <origin rpy="0 0 -1.57" xyz="0 0 -0.04"/>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/mpo_500/MPO-500-SICK.STL"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/mpo_500/MPO-500-SICK.STL"/>
       </geometry>
       <material name="Neobotix/Yellow"/>
     </visual>
@@ -388,7 +388,7 @@
     <visual>
       <origin rpy="0 0 -1.5708" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/cabinet/MMO-500 V1.1 UR10 Schaltschrank2.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/cabinet/MMO-500 V1.1 UR10 Schaltschrank2.stl" scale="0.001 0.001 0.001"/>
       </geometry>
       <material name="Neobotix/Grey"/>
     </visual>
@@ -408,7 +408,7 @@
   <link name="ur10base_link">
     <visual>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/ur10/visual/base.dae"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/ur10/visual/base.dae"/>
       </geometry>
       <material name="LightGrey">
         <color rgba="0.7 0.7 0.7 1.0"/>
@@ -416,7 +416,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/ur10/collision/base.stl"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/ur10/collision/base.stl"/>
       </geometry>
     </collision>
     <inertial>
@@ -436,7 +436,7 @@
   <link name="ur10shoulder_link">
     <visual>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/ur10/visual/shoulder.dae"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/ur10/visual/shoulder.dae"/>
       </geometry>
       <material name="LightGrey">
         <color rgba="0.7 0.7 0.7 1.0"/>
@@ -444,7 +444,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/ur10/collision/shoulder.stl"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/ur10/collision/shoulder.stl"/>
       </geometry>
     </collision>
     <inertial>
@@ -464,7 +464,7 @@
   <link name="ur10upper_arm_link">
     <visual>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/ur10/visual/upperarm.dae"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/ur10/visual/upperarm.dae"/>
       </geometry>
       <material name="LightGrey">
         <color rgba="0.7 0.7 0.7 1.0"/>
@@ -472,7 +472,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/ur10/collision/upperarm.stl"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/ur10/collision/upperarm.stl"/>
       </geometry>
     </collision>
     <inertial>
@@ -492,7 +492,7 @@
   <link name="ur10forearm_link">
     <visual>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/ur10/visual/forearm.dae"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/ur10/visual/forearm.dae"/>
       </geometry>
       <material name="LightGrey">
         <color rgba="0.7 0.7 0.7 1.0"/>
@@ -500,7 +500,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/ur10/collision/forearm.stl"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/ur10/collision/forearm.stl"/>
       </geometry>
     </collision>
     <inertial>
@@ -520,7 +520,7 @@
   <link name="ur10wrist_1_link">
     <visual>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/ur10/visual/wrist1.dae"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/ur10/visual/wrist1.dae"/>
       </geometry>
       <material name="LightGrey">
         <color rgba="0.7 0.7 0.7 1.0"/>
@@ -528,7 +528,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/ur10/collision/wrist1.stl"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/ur10/collision/wrist1.stl"/>
       </geometry>
     </collision>
     <inertial>
@@ -548,7 +548,7 @@
   <link name="ur10wrist_2_link">
     <visual>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/ur10/visual/wrist2.dae"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/ur10/visual/wrist2.dae"/>
       </geometry>
       <material name="LightGrey">
         <color rgba="0.7 0.7 0.7 1.0"/>
@@ -556,7 +556,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/ur10/collision/wrist2.stl"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/ur10/collision/wrist2.stl"/>
       </geometry>
     </collision>
     <inertial>
@@ -576,7 +576,7 @@
   <link name="ur10wrist_3_link">
     <visual>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/ur10/visual/wrist3.dae"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/ur10/visual/wrist3.dae"/>
       </geometry>
       <material name="LightGrey">
         <color rgba="0.7 0.7 0.7 1.0"/>
@@ -584,7 +584,7 @@
     </visual>
     <collision>
       <geometry>
-        <mesh filename="package://mmo_500_description/meshes/ur10/collision/wrist3.stl"/>
+        <mesh filename="package://mmo_500_description/urdf/meshes/ur10/collision/wrist3.stl"/>
       </geometry>
     </collision>
     <inertial>

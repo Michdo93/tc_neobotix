@@ -17,7 +17,7 @@
       <visual>
         <origin xyz="0 0 -0.04" rpy="0 0 -1.57" />
         <geometry>
-          <mesh filename="package://mmo_500_description/meshes/mpo_500/MPO-500-SICK.STL" />
+          <mesh filename="package://mmo_500_description/urdf/meshes/mpo_500/MPO-500-SICK.STL" />
         </geometry>
         <material name="Neobotix/Yellow" />
       </visual>
