@@ -59,7 +59,7 @@
   <node name="$(arg robotname)_spawn" pkg="gazebo_ros" type="spawn_model" output="screen"
   args="-urdf -param robot_description -model $(arg robotname) " />
 
-  <!-- For mmo_500 -->
+  <!-- For mpo_500 -->
   <include file="$(find neo_simulation)/config/controller/launch/controller_utils.launch"/>
 
   <rosparam file="$(find neo_simulation)/config/controller/arm_controller_ur10.yaml" command="load"/>
