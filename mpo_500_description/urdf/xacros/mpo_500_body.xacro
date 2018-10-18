@@ -13,7 +13,7 @@
       <visual>
         <origin xyz="0. 0. 0.215" rpy="0 0 1.571" />
         <geometry>
-            <mesh filename="package://mpo_500_description/meshes/MPO-500-BODY.STL"/>
+            <mesh filename="package://mpo_500_description/urdf/meshes/MPO-500-BODY.STL"/>
         </geometry>
         <material name="Neobotix/Grey" />
       </visual>
