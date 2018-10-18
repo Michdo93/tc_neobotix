@@ -20,7 +20,7 @@
     <visual>
      <origin xyz="0 0 0" rpy="0 0 1.571" />
      <geometry>
-        <mesh filename="package://neo_simulation/robots/mpo_500/meshes/MPO-500-WHEEL.STL"/>
+        <mesh filename="package://mpo_500_description/meshes/MPO-500-WHEEL.STL"/>
      </geometry>
      <material name="Neobotix/Black" />
     </visual>

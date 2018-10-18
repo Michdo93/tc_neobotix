@@ -2,19 +2,19 @@
 <robot name="mpo_500" xmlns:xacro="http://www.ros.org/wiki/xacro">
 
   <!--GAZEBO REFERENCES -->
-  <xacro:include filename="$(find neo_simulation)/robots/mpo_500/xacros/mpo_500_gazebo.xacro" />
+  <xacro:include filename="$(find mpo_500_description)/xacros/mpo_500_gazebo.xacro" />
 
   <!-- MATERIALS -->
-  <xacro:include filename="$(find neo_simulation)/robots/mpo_500/xacros/mpo_500_materials.xacro" />
+  <xacro:include filename="$(find mpo_500_description)/xacros/mpo_500_materials.xacro" />
 
   <!-- BODY -->
-  <xacro:include filename="$(find neo_simulation)/robots/mpo_500/xacros/mpo_500_body.xacro" />
+  <xacro:include filename="$(find mpo_500_description)/xacros/mpo_500_body.xacro" />
  
   <!-- WHEELS -->
-  <xacro:include filename="$(find neo_simulation)/robots/mpo_500/xacros/omni_wheel.xacro" />
+  <xacro:include filename="$(find mpo_500_description)/xacros/omni_wheel.xacro" />
 
   <!-- SENSORS --> 
-  <xacro:include filename="$(find neo_simulation)/robots/mpo_500/xacros/sick_s300_laser.xacro" />
+  <xacro:include filename="$(find mpo_500_description)/xacros/sick_s300_laser.xacro" />
 
 
   <!-- Base Macro-->
