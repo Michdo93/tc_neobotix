@@ -20,7 +20,7 @@
     <visual>
      <origin xyz="0 0 0" rpy="0 0 1.571" />
      <geometry>
-        <mesh filename="package://neo_simulation/robots/mmo_500/meshes/mpo_500/Mecanum-Rad ${suffix}.stl" scale="0.001 0.001 0.001"/>
+        <mesh filename="package://mmo_500_description/meshes/mpo_500/Mecanum-Rad ${suffix}.stl" scale="0.001 0.001 0.001"/>
      </geometry>
      <material name="Neobotix/Black" />
     </visual>

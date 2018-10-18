@@ -20,7 +20,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 -1.5708" />
         <geometry>
-            <mesh filename="package://neo_simulation/robots/mmo_500/meshes/cabinet/MMO-500 V1.1 UR10 Schaltschrank2.stl" scale="0.001 0.001 0.001"/>
+            <mesh filename="package://mmo_500_description/meshes/cabinet/MMO-500 V1.1 UR10 Schaltschrank2.stl" scale="0.001 0.001 0.001"/>
         </geometry>
         <material name="Neobotix/Grey" />
       </visual>

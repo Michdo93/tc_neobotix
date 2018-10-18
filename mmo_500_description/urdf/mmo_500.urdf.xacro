@@ -3,32 +3,32 @@
 
   <!--GAZEBO REFERENCES 
   MPO_500-->
-  <xacro:include filename="$(find neo_simulation)/robots/mmo_500/urdf/mpo_500/xacros/mpo_500_gazebo.xacro" />
+  <xacro:include filename="$(find mmo_500_description)/urdf/mpo_500/xacros/mpo_500_gazebo.xacro" />
 
  <!--CABINET-->
-  <xacro:include filename="$(find neo_simulation)/robots/mmo_500/urdf/cabinet/cabinet_gazebo.xacro" />
+  <xacro:include filename="$(find mmo_500_description)/urdf/cabinet/cabinet_gazebo.xacro" />
 
   <!--ur10 -->
-  <xacro:include filename="$(find neo_simulation)/robots/mmo_500/urdf/ur10/common.gazebo.xacro" />
+  <xacro:include filename="$(find mmo_500_description)/urdf/ur10/common.gazebo.xacro" />
 
 
   <!-- MATERIALS -->
-  <xacro:include filename="$(find neo_simulation)/robots/mmo_500/urdf/mpo_500/xacros/mpo_500_materials.xacro" />
+  <xacro:include filename="$(find mmo_500_description)/urdf/mpo_500/xacros/mpo_500_materials.xacro" />
 
   <!-- BODY -->
-  <xacro:include filename="$(find neo_simulation)/robots/mmo_500/urdf/mpo_500/xacros/mpo_500_body.xacro" />
+  <xacro:include filename="$(find mmo_500_description)/urdf/mpo_500/xacros/mpo_500_body.xacro" />
  
   <!-- WHEELS -->
-  <xacro:include filename="$(find neo_simulation)/robots/mmo_500/urdf/mpo_500/xacros/omni_wheel.xacro" />
+  <xacro:include filename="$(find mmo_500_description)/urdf/mpo_500/xacros/omni_wheel.xacro" />
 
   <!-- SENSORS --> 
-  <xacro:include filename="$(find neo_simulation)/robots/mmo_500/urdf/mpo_500/xacros/sick_s300_laser.xacro" />
+  <xacro:include filename="$(find mmo_500_description)/urdf/mpo_500/xacros/sick_s300_laser.xacro" />
 
   <!-- CABINET --> 
-  <xacro:include filename="$(find neo_simulation)/robots/mmo_500/urdf/cabinet/cabinet.xacro" />
+  <xacro:include filename="$(find mmo_500_description)/urdf/cabinet/cabinet.xacro" />
 
   <!--ur10 -->
-  <xacro:include filename="$(find neo_simulation)/robots/mmo_500/urdf/ur10/ur10.urdf.xacro" />
+  <xacro:include filename="$(find mmo_500_description)/urdf/ur10/ur10.urdf.xacro" />
 
 
   <!-- Base Macro-->
